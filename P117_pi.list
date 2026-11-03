@@ -37,8 +37,9 @@ COSTA_1         Edgardo         costa@das.uchile.cl             117.2ARR.001 000
 COSTA_2         Edgardo         costa@das.uchile.cl             117.2ARR.002 000.0000.000     FEROS         60     0    # Spectroscopic follow-up of visual and spectroscopic binaries, 
 MOYANO          Maximiliano     mmoyano@ucn.cl                  117.2ARX.001 000.0000.000     FEROS         36     0    # Towards a better understanding of Very Low Mass Stars
 CHANAME         Julio           jchaname@astro.puc.cl           117.2ARS.001 000.0000.000     FEROS         27     0    # A CNTAC / S-PLUS Survey of Extra-tidal Stars around Globular Clusters
+ANDERSON        David           david.anderson@ucn.cl           117.2B33.001 000.0000.000     FEROS         32     0    # Benchmarking Very Low-Mass Stars in Long-Period Eclipsing Binaries: TESS-Enabled Tests of the VLMS Mass–Radius Relation
 GALAZ           Gaspar          ggalazl@gmail.com               117.2B35.001 000.0000.000     WFI           16     0    # Looking deep into the nearby galaxy NGC 7531  
-TURIS           Daniela         daniela.turis@postgrado.uv.cl   117.2B33.001 000.0000.000     FEROS         13     0    # Testing NLTE Abundance Analyses of Hot Stars with ZPEKTR
+TURIS           Daniela         daniela.turis@postgrado.uv.cl   117.2B36.001 000.0000.000     FEROS         13     0    # Testing NLTE Abundance Analyses of Hot Stars with ZPEKTR
 ZGIRSKI         Bartlomiej      bzgirski@astro-udec.cl          117.2B34.001 000.0000.000     FEROS         72     0    # Radial velocities of nearby Type 2
 DE_ALMEIDA      Florence        florence.dealmeida@mail.udp.cl  117.2B32.001 000.0000.000     FEROS         40     0    # Planets Beyond the Milky Way
 VAUGHAN         DDT             korhonen@mpia.de                117.2AS7.001 000.0000.000     FEROS          3     0    # FEROS DDT HD 20782
