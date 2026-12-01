@@ -42,3 +42,6 @@
   * Now the script also counts and adds the extra wavelength calibs we take for Ahrer during the night. 
 + **$${\color{red}26.10.2026:}$$**
   * Some small changes in (**P117_pi.list**) and the script, to account for finally starting the WFI observations for Suyu, with the new PID for MACS_J0138
+
++ **$${\color{red}01.12.2026:}$$**
+   * Johanna Müller-Horn: both programs (117.2ARA.001, 117.2ARB.001) are now counted together. 
