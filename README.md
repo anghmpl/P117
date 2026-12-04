@@ -47,4 +47,4 @@
    * Johanna Müller-Horn: both programs (117.2ARA.001, 117.2ARB.001) are now counted together.
      
 + **$${\color{red}04.12.2026:}$$**
-   * The P117ESOarchive_new : some changes in python (after an update) and ESO query keywords, so this is a new version.
+   * The **P117_ESOarchive_new** : some changes in python (after an update) and ESO query keywords, so this is a new version.
