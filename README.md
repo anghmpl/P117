@@ -48,3 +48,10 @@
      
 + **$${\color{red}04.12.2026:}$$**
    * The **P117_ESOarchive_new** : some changes in python (after an update) and ESO query keywords, so this is a new version.
+
++ **$${\color{red}22.12.2026:}$$**
+   * The **P117_ESOarchive_new** : this is a new copy from today (Dec. 22nd), which worked for my python version:
+   * **Python version is 3.15.3.**
+   * **Numpy version is 2.5.5.**
+   * **Pandas version is 3.1.2.**
+   * **Matplotlib version is 3.11.2.**
